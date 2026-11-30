@@ -331,6 +331,7 @@ Regular practice and assessment help track your progress and identify areas for 
 #### General English Tests
 - [Cambridge English](https://yvoronoy.github.io/awesome-english/go/cambridge-english/) - Official practice tests for various Cambridge English qualifications.
 - [IELTS Practice](https://yvoronoy.github.io/awesome-english/go/ielts-practice/) - Free IELTS practice materials.
+- [BandLadder](https://bandladder.com/ielts-mock-test) - IELTS Academic and General Training practice with free Reading and Listening tests, timed mocks, and AI feedback for Writing and Speaking.
 - [TOEFL Resources](https://yvoronoy.github.io/awesome-english/go/toefl-resources/) - Official TOEFL iBT preparation resources.
 
 #### Skill-Specific Practice
