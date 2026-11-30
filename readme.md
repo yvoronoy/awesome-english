@@ -150,6 +150,7 @@ The list includes language exchange platforms, apps for pronunciation, forums.
 - [BoldVoice](https://yvoronoy.github.io/awesome-english/go/boldvoice/) - Accent-coaching app with instant AI and real-coach feedback to make your spoken English clearer.
 - [Speak](https://yvoronoy.github.io/awesome-english/go/speak/) - AI conversation partner you talk to out loud for real speaking practice.
 - [Speechling](https://yvoronoy.github.io/awesome-english/go/speechling/) - Record sentences and get pronunciation feedback from real human coaches, free.
+- [Learn Pronounce](https://yvoronoy.github.io/awesome-english/go/learn-pronounce/) - Free tool that speaks any English word aloud in six accents — American, British, Australian, Indian, Canadian and Irish — with IPA transcriptions and a listening quiz. No account needed.
 
 ## Watching
 
