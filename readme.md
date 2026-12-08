@@ -332,6 +332,7 @@ Regular practice and assessment help track your progress and identify areas for 
 - [Cambridge English](https://yvoronoy.github.io/awesome-english/go/cambridge-english/) - Official practice tests for various Cambridge English qualifications.
 - [IELTS Practice](https://yvoronoy.github.io/awesome-english/go/ielts-practice/) - Free IELTS practice materials.
 - [TOEFL Resources](https://yvoronoy.github.io/awesome-english/go/toefl-resources/) - Official TOEFL iBT preparation resources.
+- [toeflprep.online](https://toeflprep.online) - TOEFL iBT practice in the 2026 format: free mock tests, section drills and lessons, with optional paid plans.
 
 #### Skill-Specific Practice
 - Listening: Daily dictation exercises and audio comprehension tests
