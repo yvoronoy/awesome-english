@@ -150,6 +150,7 @@ The list includes language exchange platforms, apps for pronunciation, forums.
 - [BoldVoice](https://yvoronoy.github.io/awesome-english/go/boldvoice/) - Accent-coaching app with instant AI and real-coach feedback to make your spoken English clearer.
 - [Speak](https://yvoronoy.github.io/awesome-english/go/speak/) - AI conversation partner you talk to out loud for real speaking practice.
 - [Speechling](https://yvoronoy.github.io/awesome-english/go/speechling/) - Record sentences and get pronunciation feedback from real human coaches, free.
+- [LanguagecertLab](https://languagecertlab.com/) - Independent LanguageCert Academic speaking practice: Part 1–4 question banks and a 14-minute AI mock test with a practice report (one full mock free after signing up; more practice needs a one-time VIP purchase). Not affiliated with LanguageCert.
 
 ## Watching
 
