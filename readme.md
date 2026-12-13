@@ -313,6 +313,7 @@ These tools enhance your English learning experience with interactive features a
 - [BeLikeNative](https://yvoronoy.github.io/awesome-english/go/belikenative/) - L1-aware grammar and style checker that helps non-native speakers write natural English. Available as a Chrome extension.
 - [YouGlish](https://yvoronoy.github.io/awesome-english/go/youglish/) - Learn word pronunciation from real-world videos.
 - [Visuwords](https://yvoronoy.github.io/awesome-english/go/visuwords/) - Visual dictionary showing word relationships and connections.
+- [Hibota](https://hibota.com/) - Shows English subtitles with your own language underneath on Netflix, YouTube and TV channels' sites, including live TV such as BBC iPlayer and ITVX. Free without limit where the site has both subtitles; AI translation and word lookups have a daily free allowance. For computers, iPhone, iPad and Android (in Firefox).
 
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
