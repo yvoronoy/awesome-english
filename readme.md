@@ -288,6 +288,7 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [Quizlet](https://yvoronoy.github.io/awesome-english/go/quizlet/) - Create and study flashcard sets with various learning modes.
 - [KaChiKa](https://yvoronoy.github.io/awesome-english/go/kachika/) - Snap a photo of any object to extract English vocabulary in real-life context, with FSRS-based flashcards.
 - [Sink In](https://yvoronoy.github.io/awesome-english/go/sink-in/) - Phrasal verbs as a system. The app has animated illustrations and flashcards
+- [Word Atlas / Ciguang](https://api.billswise.cn/app/en/) - 7,298 illustrated IELTS vocabulary words with UK/US audio, interactive word-family map, and FSRS-6 spaced repetition (free open-source web app + native iOS app).
 
 #### Dictionary Resources 📚
 - [Forvo](https://yvoronoy.github.io/awesome-english/go/forvo/) - Native speaker pronunciations of words from different English-speaking regions.
