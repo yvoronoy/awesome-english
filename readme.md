@@ -271,6 +271,7 @@ Understanding grammar is essential for mastering English. These resources provid
 - [Ego4u](https://yvoronoy.github.io/awesome-english/go/ego4u/) - Comprehensive grammar lessons and interactive tests.
 - [My English Pages](https://yvoronoy.github.io/awesome-english/go/my-english-pages/) - Detailed grammar reference guide with examples and exercises.
 - [English Club](https://yvoronoy.github.io/awesome-english/go/english-club/) - Clear explanations of English grammar rules with practice activities.
+- [Kamo](https://kamo.school/en/) - iOS and Android app with an A1–C1 English course whose grammar notes are in Ukrainian, Polish, Czech or Slovak, plus story lessons and spaced-repetition vocabulary. Free core course, optional Pro.
 
 ## Vocabulary
 
