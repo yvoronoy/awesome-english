@@ -331,6 +331,7 @@ Regular practice and assessment help track your progress and identify areas for 
 #### General English Tests
 - [Cambridge English](https://yvoronoy.github.io/awesome-english/go/cambridge-english/) - Official practice tests for various Cambridge English qualifications.
 - [IELTS Practice](https://yvoronoy.github.io/awesome-english/go/ielts-practice/) - Free IELTS practice materials.
+- [IELTS Band Score Calculator](https://qordjr2037-ctrl.github.io/ielts-band-score-tools/) - Free browser-only IELTS overall band rounding, Listening/Reading raw score conversion, Writing criteria breakdown, and Task 1/2 word counter (includes an optional paid essay review link).
 - [TOEFL Resources](https://yvoronoy.github.io/awesome-english/go/toefl-resources/) - Official TOEFL iBT preparation resources.
 
 #### Skill-Specific Practice
