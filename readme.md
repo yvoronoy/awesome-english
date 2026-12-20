@@ -280,6 +280,7 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [Ogden's Basic English](https://yvoronoy.github.io/awesome-english/go/ogdens-basic-english/) - List of 850 essential English words forming the foundation of the language; basis for Simple English Wikipedia.
 - [Book: Verbal Advantage by Charles Harrington Elster](https://yvoronoy.github.io/awesome-english/go/book-verbal-advantage-by-charles-harrington-elster/) - Advanced vocabulary building with detailed explanations and examples.
 - [Tatoeba](https://yvoronoy.github.io/awesome-english/go/tatoeba/) - Open database of millions of example sentences with translations and audio.
+- [NameTracing.org](https://nametracing.org/) - Free printable Dolch sight words, alphabet, and cursive/print handwriting worksheets with no login.
 
 ### Study Tools 🎯
 #### Flashcard Apps
