@@ -326,6 +326,7 @@ Regular practice and assessment help track your progress and identify areas for 
 - [Duolingo](https://yvoronoy.github.io/awesome-english/go/duolingo/) - Gamified language learning platform with daily exercises and progress tracking.
 - [TED](https://yvoronoy.github.io/awesome-english/go/ted/) - A vast library of talks with interactive transcripts, ideal for authentic listening practice.
 - [The Daily Lesson](https://yvoronoy.github.io/awesome-english/go/the-daily-lesson/) - 365 daily 5-minute English lessons across 4 tracks (learn / grow / teach / trivia) with an AI teacher (Kelly). Runs a live vocabulary-retention pilot with Cohen's d measurement at [/pilot](https://yvoronoy.github.io/awesome-english/go/pilot/). Free 7-day trial.
+- [English Tests](https://english-tests.com) - Grammar topics with tests, reading and listening (British and American English), vocabulary with pictures and audio, a level test and games for learners from A1 to C2. Free core content, optional Premium.
 
 ### Test Preparation Resources 📚
 #### General English Tests
