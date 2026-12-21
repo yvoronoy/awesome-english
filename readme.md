@@ -332,6 +332,7 @@ Regular practice and assessment help track your progress and identify areas for 
 - [Cambridge English](https://yvoronoy.github.io/awesome-english/go/cambridge-english/) - Official practice tests for various Cambridge English qualifications.
 - [IELTS Practice](https://yvoronoy.github.io/awesome-english/go/ielts-practice/) - Free IELTS practice materials.
 - [TOEFL Resources](https://yvoronoy.github.io/awesome-english/go/toefl-resources/) - Official TOEFL iBT preparation resources.
+- [LingoLeap](https://lingoleap.ai/mock-test) - Independent AI-scored 2026 adaptive TOEFL iBT and IELTS practice platform (not affiliated with ETS); includes a free full 4-section 2026 TOEFL mock (PQ26-1), 16 free Reading & Listening sets, and free Mango AI Tutor (paid plans unlock 126 full mocks).
 
 #### Skill-Specific Practice
 - Listening: Daily dictation exercises and audio comprehension tests
