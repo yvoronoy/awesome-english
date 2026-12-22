@@ -283,7 +283,8 @@ Building a strong vocabulary is crucial for effective communication. These resou
 
 ### Study Tools 🎯
 #### Flashcard Apps
-- [Anki][anki-url] - Flashcard app using spaced repetition for efficient vocabulary memorization.
+
+- [ContextCat Reader Extension](https://github.com/leonvarga-dev/contextcat-chrome-extension) - Open-source (MIT) zero-tracking browser extension that saves English words inside their exact surrounding sentence and links free CEFR A1-C1 graded mystery stories.- [Anki][anki-url] - Flashcard app using spaced repetition for efficient vocabulary memorization.
 - [Memrise](https://yvoronoy.github.io/awesome-english/go/memrise/) - User-created vocabulary lists with mnemonics and spaced repetition.
 - [Quizlet](https://yvoronoy.github.io/awesome-english/go/quizlet/) - Create and study flashcard sets with various learning modes.
 - [KaChiKa](https://yvoronoy.github.io/awesome-english/go/kachika/) - Snap a photo of any object to extract English vocabulary in real-life context, with FSRS-based flashcards.
