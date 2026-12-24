@@ -610,5 +610,9 @@
   "https://www.lingq.com/": {
     "slug": "lingq",
     "title": "LingQ"
+  },
+  "https://api.billswise.cn/app/en/": {
+    "slug": "word-atlas-ciguang",
+    "title": "Word Atlas / Ciguang"
   }
 }
