@@ -173,7 +173,7 @@ Watching YouTube helps learn English by providing exposure to authentic language
 - [RealLife English](https://yvoronoy.github.io/awesome-english/go/reallife-english/) - Videos discussing various learning methods and the mindset required to embark on your English learning journey.
 - [Speak English With Vanessa](https://yvoronoy.github.io/awesome-english/go/speak-english-with-vanessa/) - Free lessons on natural, conversational American English, from everyday phrases to listening practice.
 - [mmmEnglish](https://yvoronoy.github.io/awesome-english/go/mmmenglish/) - Free lessons from teacher Emma on pronunciation, vocabulary, and natural spoken English.
-- [Learn English with Bob the Canadian](https://www.youtube.com/@LearnEnglishWithBobTheCanadian) - Free, slow and clear lessons on everyday vocabulary, phrases, and conversation, often filmed outdoors on his farm.
+- [Learn English with Bob the Canadian](https://yvoronoy.github.io/awesome-english/go/learn-english-with-bob-the-canadian/) - Free, slow and clear lessons on everyday vocabulary, phrases, and conversation, often filmed outdoors on his farm.
 
 ### Live TV Channels
 
