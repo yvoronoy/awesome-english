@@ -177,6 +177,7 @@ Watching YouTube helps learn English by providing exposure to authentic language
 - [Speak English With Tiffani](https://yvoronoy.github.io/awesome-english/go/speak-english-with-tiffani/) - Free lessons on American English vocabulary, speaking confidence, and natural expressions.
 - [Oxford Online English](https://yvoronoy.github.io/awesome-english/go/oxford-online-english/) - Free, structured lessons on grammar, pronunciation, speaking, and IELTS, sorted by level.
 - [JForrest English](https://yvoronoy.github.io/awesome-english/go/jforrest-english/) - Free daily lessons on vocabulary, phrasal verbs, and fluency, often built around news stories and shadowing practice.
+- [English Addict with Mr Duncan](https://www.youtube.com/@EnglishAddict) - Free lessons and long live streams on everyday British English, from one of YouTube's longest-running English teachers.
 
 ### Live TV Channels
 
