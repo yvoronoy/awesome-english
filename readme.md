@@ -167,6 +167,7 @@ Watching YouTube helps learn English by providing exposure to authentic language
 - [Learn English with Let's Talk](https://yvoronoy.github.io/awesome-english/go/learn-english-with-lets-talk/) - Experts explain how to handle various daily situations and what phrases to use.
 - [Learn English With TV Series](https://yvoronoy.github.io/awesome-english/go/learn-english-with-tv-series/) - Method to enhance listening comprehension using TV shows, movies, and talk shows.
 - [RealLife English](https://yvoronoy.github.io/awesome-english/go/reallife-english/) - Videos discussing various learning methods and the mindset required to embark on your English learning journey.
+- [English Addict with Mr Duncan](https://www.youtube.com/@EnglishAddict) - Free lessons and long live streams on everyday British English, from one of YouTube's longest-running English teachers.
 
 ### Live TV Channels
 
