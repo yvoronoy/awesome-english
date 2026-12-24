@@ -317,6 +317,7 @@ These tools enhance your English learning experience with interactive features a
 
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
+- [EF SET](https://www.efset.org) - Free CEFR-aligned (A1–C2) standardized English tests (15, 50, or 90 minutes) with a shareable certificate.
 
 ## Exercises and Tests
 
