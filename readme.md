@@ -300,7 +300,7 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [ReversoContext](https://yvoronoy.github.io/awesome-english/go/reversocontext/) - See words and phrases used in authentic contexts.
 - [Word Orb](https://yvoronoy.github.io/awesome-english/go/word-orb/) - 162,253 English words with IPA pronunciation, etymology, part of speech, and 601,143 translations across 47 languages. Free anonymous tier, HTTPS, CORS enabled — also usable as a programmatic dictionary API.
 - [Pronounce](https://yvoronoy.github.io/awesome-english/go/pronounce/) - Pronunciation dictionary for tech and developer jargon (kubectl, nginx, GIF, JSON) — 1,650+ entries with IPA, audio, and source citations, plus a quiz mode. Free, no install; useful for non-native engineers.
-- [WordReference](https://www.wordreference.com) - Free bilingual dictionaries, English definitions, collocations, and active language forums for nuanced usage questions.
+- [WordReference](https://yvoronoy.github.io/awesome-english/go/wordreference/) - Free bilingual dictionaries, English definitions, collocations, and active language forums for nuanced usage questions.
 
 ## Tools
 

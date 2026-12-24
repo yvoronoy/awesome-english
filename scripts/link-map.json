@@ -622,5 +622,9 @@
   "https://languagetool.org": {
     "slug": "languagetool",
     "title": "LanguageTool"
+  },
+  "https://www.wordreference.com": {
+    "slug": "wordreference",
+    "title": "WordReference"
   }
 }
