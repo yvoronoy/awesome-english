@@ -614,5 +614,9 @@
   "https://api.billswise.cn/app/en/": {
     "slug": "word-atlas-ciguang",
     "title": "Word Atlas / Ciguang"
+  },
+  "https://www.busuu.com": {
+    "slug": "busuu",
+    "title": "Busuu"
   }
 }
