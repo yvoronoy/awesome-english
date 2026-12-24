@@ -682,5 +682,9 @@
   "https://www.youtube.com/@ArnelsEverydayEnglish": {
     "slug": "arnels-everyday-english",
     "title": "Arnel's Everyday English"
+  },
+  "https://refine.sh": {
+    "slug": "refine",
+    "title": "Refine"
   }
 }
