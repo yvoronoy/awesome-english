@@ -630,5 +630,9 @@
   "https://www.efset.org": {
     "slug": "ef-set",
     "title": "EF SET"
+  },
+  "https://www.clozemaster.com": {
+    "slug": "clozemaster",
+    "title": "Clozemaster"
   }
 }
