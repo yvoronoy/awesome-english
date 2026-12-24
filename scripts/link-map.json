@@ -618,5 +618,9 @@
   "https://www.busuu.com": {
     "slug": "busuu",
     "title": "Busuu"
+  },
+  "https://languagetool.org": {
+    "slug": "languagetool",
+    "title": "LanguageTool"
   }
 }
