@@ -57,6 +57,7 @@ Podcasts provide an engaging medium to enhance listening skills through diverse 
 #### Beginner Friendly 🔰
 - [6 Minute English](https://yvoronoy.github.io/awesome-english/go/6-minute-english/) - Teaches useful English language for everyday situations with the BBC.
 - [ESL Podcasts](https://yvoronoy.github.io/awesome-english/go/esl-podcasts/) - Ideal for those looking to improve English speaking and listening skills.
+- [Slow English FM Daily News](https://open.spotify.com/show/7Ea3JJuPNj5ARwR9ELvoQy) - Daily world news bulletin in slow, easy English.
 
 #### Intermediate Level 📚
 - [All Ears English](https://yvoronoy.github.io/awesome-english/go/all-ears-english/) - Focuses on advanced conversational American English.
@@ -135,6 +136,7 @@ Online radio stations provide real-time exposure to native English speakers, hel
 - [EngVid](https://yvoronoy.github.io/awesome-english/go/engvid/) - Provides free English video lessons on grammar, vocabulary, pronunciation, and more.
 - [Pimsleur](https://yvoronoy.github.io/awesome-english/go/pimsleur/) - Audio-first courses that build speaking and listening through spaced, spoken-response drills.
 - [Numblr](https://yvoronoy.github.io/awesome-english/go/numblr/) - Focused listening practice for English numbers — hear dates, times, phone numbers, and money amounts in real-world contexts and type what you hear. Great for IELTS/TOEFL prep.
+- [Slow English FM](https://slowenglish.fm/) - Free 24/7 live radio in slow, easy English with world news, stories and a live transcript that highlights each word.
 
 ## Speaking
 
@@ -167,6 +169,7 @@ Watching YouTube helps learn English by providing exposure to authentic language
 - [Learn English with Let's Talk](https://yvoronoy.github.io/awesome-english/go/learn-english-with-lets-talk/) - Experts explain how to handle various daily situations and what phrases to use.
 - [Learn English With TV Series](https://yvoronoy.github.io/awesome-english/go/learn-english-with-tv-series/) - Method to enhance listening comprehension using TV shows, movies, and talk shows.
 - [RealLife English](https://yvoronoy.github.io/awesome-english/go/reallife-english/) - Videos discussing various learning methods and the mindset required to embark on your English learning journey.
+- [Slow English FM](https://www.youtube.com/@SlowEnglishFM) - 24/7 live stream of the radio with on-screen captions that highlight each word, plus short videos.
 
 ### Live TV Channels
 
