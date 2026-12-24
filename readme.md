@@ -153,6 +153,7 @@ The list includes language exchange platforms, apps for pronunciation, forums.
 - [Speak](https://yvoronoy.github.io/awesome-english/go/speak/) - AI conversation partner you talk to out loud for real speaking practice.
 - [Speechling](https://yvoronoy.github.io/awesome-english/go/speechling/) - Record sentences and get pronunciation feedback from real human coaches, free.
 - [Praktika](https://yvoronoy.github.io/awesome-english/go/praktika/) - AI tutor app for spoken conversation practice with feedback; limited free use, most features need a subscription.
+- [Cake](https://cake.day) - Free app with short daily clips from real videos to learn natural expressions, plus speech-recognition speaking practice.
 
 ## Watching
 
