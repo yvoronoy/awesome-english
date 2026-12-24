@@ -634,5 +634,9 @@
   "https://www.clozemaster.com": {
     "slug": "clozemaster",
     "title": "Clozemaster"
+  },
+  "https://learningenglish.voanews.com": {
+    "slug": "voa-learning-english",
+    "title": "VOA Learning English"
   }
 }
