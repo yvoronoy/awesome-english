@@ -646,5 +646,9 @@
   "https://praktika.ai": {
     "slug": "praktika",
     "title": "Praktika"
+  },
+  "https://cake.day": {
+    "slug": "cake",
+    "title": "Cake"
   }
 }
