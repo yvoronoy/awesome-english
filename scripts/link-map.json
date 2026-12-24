@@ -626,5 +626,9 @@
   "https://www.wordreference.com": {
     "slug": "wordreference",
     "title": "WordReference"
+  },
+  "https://www.efset.org": {
+    "slug": "ef-set",
+    "title": "EF SET"
   }
 }
