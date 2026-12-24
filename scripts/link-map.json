@@ -650,5 +650,9 @@
   "https://cake.day": {
     "slug": "cake",
     "title": "Cake"
+  },
+  "https://www.youtube.com/@SpeakEnglishWithVanessa": {
+    "slug": "speak-english-with-vanessa",
+    "title": "Speak English With Vanessa"
   }
 }
