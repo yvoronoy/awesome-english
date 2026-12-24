@@ -312,6 +312,7 @@ These tools enhance your English learning experience with interactive features a
 - [Grammarly](https://yvoronoy.github.io/awesome-english/go/grammarly/) - Writing assistant for checking grammar, spelling, and style in real-time.
 - [BeLikeNative](https://yvoronoy.github.io/awesome-english/go/belikenative/) - L1-aware grammar and style checker that helps non-native speakers write natural English. Available as a Chrome extension.
 - [YouGlish](https://yvoronoy.github.io/awesome-english/go/youglish/) - Learn word pronunciation from real-world videos.
+- [ReadFluent](https://speakly-app.github.io/) - Free browser-based reading/pronunciation trainer: paste any English text and it shows IPA + translation under every word, reads aloud with karaoke-style highlighting, and includes speech-recognition-scored shadowing practice and minimal-pairs drills. No install or account needed.
 - [Visuwords](https://yvoronoy.github.io/awesome-english/go/visuwords/) - Visual dictionary showing word relationships and connections.
 
 ### Assessment Tools 📊
