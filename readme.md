@@ -136,7 +136,7 @@ Online radio stations provide real-time exposure to native English speakers, hel
 - [Pimsleur](https://yvoronoy.github.io/awesome-english/go/pimsleur/) - Audio-first courses that build speaking and listening through spaced, spoken-response drills.
 - [Numblr](https://yvoronoy.github.io/awesome-english/go/numblr/) - Focused listening practice for English numbers — hear dates, times, phone numbers, and money amounts in real-world contexts and type what you hear. Great for IELTS/TOEFL prep.
 - [VOA Learning English](https://yvoronoy.github.io/awesome-english/go/voa-learning-english/) - Free news stories read slowly in simple American English, with audio, video and full transcripts.
-- [ELLLO](https://www.elllo.org) - Free library of 3,000+ listening lessons for all levels, with audio or video, transcripts, vocabulary notes, and quizzes.
+- [ELLLO](https://yvoronoy.github.io/awesome-english/go/elllo/) - Free library of 3,000+ listening lessons for all levels, with audio or video, transcripts, vocabulary notes, and quizzes.
 
 ## Speaking
 

@@ -638,5 +638,9 @@
   "https://learningenglish.voanews.com": {
     "slug": "voa-learning-english",
     "title": "VOA Learning English"
+  },
+  "https://www.elllo.org": {
+    "slug": "elllo",
+    "title": "ELLLO"
   }
 }
