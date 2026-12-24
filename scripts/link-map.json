@@ -642,5 +642,9 @@
   "https://www.elllo.org": {
     "slug": "elllo",
     "title": "ELLLO"
+  },
+  "https://praktika.ai": {
+    "slug": "praktika",
+    "title": "Praktika"
   }
 }
