@@ -610,5 +610,57 @@
   "https://www.lingq.com/": {
     "slug": "lingq",
     "title": "LingQ"
+  },
+  "https://api.billswise.cn/app/en/": {
+    "slug": "word-atlas-ciguang",
+    "title": "Word Atlas / Ciguang"
+  },
+  "https://www.busuu.com": {
+    "slug": "busuu",
+    "title": "Busuu"
+  },
+  "https://languagetool.org": {
+    "slug": "languagetool",
+    "title": "LanguageTool"
+  },
+  "https://www.wordreference.com": {
+    "slug": "wordreference",
+    "title": "WordReference"
+  },
+  "https://www.efset.org": {
+    "slug": "ef-set",
+    "title": "EF SET"
+  },
+  "https://www.clozemaster.com": {
+    "slug": "clozemaster",
+    "title": "Clozemaster"
+  },
+  "https://learningenglish.voanews.com": {
+    "slug": "voa-learning-english",
+    "title": "VOA Learning English"
+  },
+  "https://www.elllo.org": {
+    "slug": "elllo",
+    "title": "ELLLO"
+  },
+  "https://praktika.ai": {
+    "slug": "praktika",
+    "title": "Praktika"
+  },
+  "https://cake.day": {
+    "slug": "cake",
+    "title": "Cake"
+  },
+  "https://www.youtube.com/@SpeakEnglishWithVanessa": {
+    "slug": "speak-english-with-vanessa",
+    "title": "Speak English With Vanessa"
+  },
+  "https://www.youtube.com/@mmmEnglish_Emma": {
+    "slug": "mmmenglish",
+    "title": "mmmEnglish"
+  },
+  "https://www.youtube.com/@LearnEnglishWithBobTheCanadian": {
+    "slug": "learn-english-with-bob-the-canadian",
+    "title": "Learn English with Bob the Canadian"
   }
 }
