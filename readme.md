@@ -13,6 +13,7 @@ This list is for:
 ## Contents
 
 - [Top Picks](#top-picks)
+- [Sponsors](#sponsors)
 - [Methods & Techniques](#methods--techniques)
 - [Listening](#listening)
 - [Speaking](#speaking)
@@ -37,6 +38,10 @@ This list is for:
 - [Harry Potter Series](#books) - Popular book series with gradually increasing language complexity, suitable for learners.
 - [ChatGPT](#recommended-llms) - Versatile AI for conversational practice, writing help, and vocabulary exploration.
 <!--lint disable awesome-list-item-->
+
+## Sponsors
+
+Sponsors pay to appear here, and paying never affects which resources are listed. [Sponsor Awesome English](sponsors.md) from $19 a month.
 
 ## Methods & Techniques
 

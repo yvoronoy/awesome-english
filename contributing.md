@@ -14,6 +14,10 @@ A good addition is:
   grammar, vocabulary, tools, etc.)
 - A working link to the resource itself, not a review or article about it
 - Described honestly in one short line
+- Established, with clear, verifiable traction, such as an active user base,
+  independent reviews or a well-known publisher
+
+New products are welcome to come back once they have a track record.
 
 Add one line to the matching section of `readme.md`, using this format:
 
@@ -34,7 +38,7 @@ and follow that section's existing order.
 
 ## Submitting
 
-Fork the repo, add your line, and open a pull request.
+Fork the repository, add your line, and open a pull request.
 
 ## Updating your PR
 
@@ -46,3 +50,8 @@ the existing one. If you're not sure how to do that,
 on the different ways you can update your PR so that we can merge it.
 
 Thank you for your suggestions!
+
+## Sponsoring
+
+Paid sponsor slots are separate from the list. Sponsoring doesn't affect
+whether a resource gets listed. See [sponsors.md](sponsors.md) for details.
