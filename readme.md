@@ -135,6 +135,8 @@ Online radio stations provide real-time exposure to native English speakers, hel
 - [EngVid](https://yvoronoy.github.io/awesome-english/go/engvid/) - Provides free English video lessons on grammar, vocabulary, pronunciation, and more.
 - [Pimsleur](https://yvoronoy.github.io/awesome-english/go/pimsleur/) - Audio-first courses that build speaking and listening through spaced, spoken-response drills.
 - [Numblr](https://yvoronoy.github.io/awesome-english/go/numblr/) - Focused listening practice for English numbers — hear dates, times, phone numbers, and money amounts in real-world contexts and type what you hear. Great for IELTS/TOEFL prep.
+- [VOA Learning English](https://yvoronoy.github.io/awesome-english/go/voa-learning-english/) - Free news stories read slowly in simple American English, with audio, video and full transcripts.
+- [ELLLO](https://yvoronoy.github.io/awesome-english/go/elllo/) - Free library of 3,000+ listening lessons for all levels, with audio or video, transcripts, vocabulary notes, and quizzes.
 
 ## Speaking
 
@@ -150,6 +152,8 @@ The list includes language exchange platforms, apps for pronunciation, forums.
 - [BoldVoice](https://yvoronoy.github.io/awesome-english/go/boldvoice/) - Accent-coaching app with instant AI and real-coach feedback to make your spoken English clearer.
 - [Speak](https://yvoronoy.github.io/awesome-english/go/speak/) - AI conversation partner you talk to out loud for real speaking practice.
 - [Speechling](https://yvoronoy.github.io/awesome-english/go/speechling/) - Record sentences and get pronunciation feedback from real human coaches, free.
+- [Praktika](https://yvoronoy.github.io/awesome-english/go/praktika/) - AI tutor app for spoken conversation practice with feedback; limited free use, most features need a subscription.
+- [Cake](https://yvoronoy.github.io/awesome-english/go/cake/) - Free app with short daily clips from real videos to learn natural expressions, plus speech-recognition speaking practice.
 
 ## Watching
 
@@ -167,6 +171,10 @@ Watching YouTube helps learn English by providing exposure to authentic language
 - [Learn English with Let's Talk](https://yvoronoy.github.io/awesome-english/go/learn-english-with-lets-talk/) - Experts explain how to handle various daily situations and what phrases to use.
 - [Learn English With TV Series](https://yvoronoy.github.io/awesome-english/go/learn-english-with-tv-series/) - Method to enhance listening comprehension using TV shows, movies, and talk shows.
 - [RealLife English](https://yvoronoy.github.io/awesome-english/go/reallife-english/) - Videos discussing various learning methods and the mindset required to embark on your English learning journey.
+- [Speak English With Vanessa](https://yvoronoy.github.io/awesome-english/go/speak-english-with-vanessa/) - Free lessons on natural, conversational American English, from everyday phrases to listening practice.
+- [mmmEnglish](https://yvoronoy.github.io/awesome-english/go/mmmenglish/) - Free lessons from teacher Emma on pronunciation, vocabulary, and natural spoken English.
+- [Learn English with Bob the Canadian](https://yvoronoy.github.io/awesome-english/go/learn-english-with-bob-the-canadian/) - Free, slow and clear lessons on everyday vocabulary, phrases, and conversation, often filmed outdoors on his farm.
+- [Speak English With Tiffani](https://yvoronoy.github.io/awesome-english/go/speak-english-with-tiffani/) - Free lessons on American English vocabulary, speaking confidence, and natural expressions.
 - [Oxford Online English](https://www.youtube.com/@oxfordonlineenglish1) - Free, structured lessons on grammar, pronunciation, speaking, and IELTS, sorted by level.
 
 ### Live TV Channels
@@ -289,7 +297,8 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [Quizlet](https://yvoronoy.github.io/awesome-english/go/quizlet/) - Create and study flashcard sets with various learning modes.
 - [KaChiKa](https://yvoronoy.github.io/awesome-english/go/kachika/) - Snap a photo of any object to extract English vocabulary in real-life context, with FSRS-based flashcards.
 - [Sink In](https://yvoronoy.github.io/awesome-english/go/sink-in/) - Phrasal verbs as a system. The app has animated illustrations and flashcards
-- [Word Atlas / Ciguang](https://api.billswise.cn/app/en/) - 7,298 illustrated IELTS vocabulary words with UK/US audio, interactive word-family map, and FSRS-6 spaced repetition (free open-source web app + native iOS app).
+- [Word Atlas / Ciguang](https://yvoronoy.github.io/awesome-english/go/word-atlas-ciguang/) - 7,298 illustrated IELTS vocabulary words with UK/US audio, interactive word-family map, and FSRS-6 spaced repetition (free open-source web app + native iOS app).
+- [Clozemaster](https://yvoronoy.github.io/awesome-english/go/clozemaster/) - Fill-in-the-blank sentence drills for building vocabulary in context; free tier covers 30 sentences per day.
 
 #### Dictionary Resources 📚
 - [Forvo](https://yvoronoy.github.io/awesome-english/go/forvo/) - Native speaker pronunciations of words from different English-speaking regions.
@@ -301,6 +310,7 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [ReversoContext](https://yvoronoy.github.io/awesome-english/go/reversocontext/) - See words and phrases used in authentic contexts.
 - [Word Orb](https://yvoronoy.github.io/awesome-english/go/word-orb/) - 162,253 English words with IPA pronunciation, etymology, part of speech, and 601,143 translations across 47 languages. Free anonymous tier, HTTPS, CORS enabled — also usable as a programmatic dictionary API.
 - [Pronounce](https://yvoronoy.github.io/awesome-english/go/pronounce/) - Pronunciation dictionary for tech and developer jargon (kubectl, nginx, GIF, JSON) — 1,650+ entries with IPA, audio, and source citations, plus a quiz mode. Free, no install; useful for non-native engineers.
+- [WordReference](https://yvoronoy.github.io/awesome-english/go/wordreference/) - Free bilingual dictionaries, English definitions, collocations, and active language forums for nuanced usage questions.
 
 ## Tools
 
@@ -315,9 +325,11 @@ These tools enhance your English learning experience with interactive features a
 - [BeLikeNative](https://yvoronoy.github.io/awesome-english/go/belikenative/) - L1-aware grammar and style checker that helps non-native speakers write natural English. Available as a Chrome extension.
 - [YouGlish](https://yvoronoy.github.io/awesome-english/go/youglish/) - Learn word pronunciation from real-world videos.
 - [Visuwords](https://yvoronoy.github.io/awesome-english/go/visuwords/) - Visual dictionary showing word relationships and connections.
+- [LanguageTool](https://yvoronoy.github.io/awesome-english/go/languagetool/) - Open-source grammar, spelling, and style checker with browser and editor add-ons; the free tier covers basic checks.
 
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
+- [EF SET](https://yvoronoy.github.io/awesome-english/go/ef-set/) - Free CEFR-aligned (A1–C2) standardized English tests (15, 50, or 90 minutes) with a shareable certificate.
 
 ## Exercises and Tests
 
@@ -328,6 +340,7 @@ Regular practice and assessment help track your progress and identify areas for 
 - [Duolingo](https://yvoronoy.github.io/awesome-english/go/duolingo/) - Gamified language learning platform with daily exercises and progress tracking.
 - [TED](https://yvoronoy.github.io/awesome-english/go/ted/) - A vast library of talks with interactive transcripts, ideal for authentic listening practice.
 - [The Daily Lesson](https://yvoronoy.github.io/awesome-english/go/the-daily-lesson/) - 365 daily 5-minute English lessons across 4 tracks (learn / grow / teach / trivia) with an AI teacher (Kelly). Runs a live vocabulary-retention pilot with Cohen's d measurement at [/pilot](https://yvoronoy.github.io/awesome-english/go/pilot/). Free 7-day trial.
+- [Busuu](https://yvoronoy.github.io/awesome-english/go/busuu/) - Structured CEFR-aligned courses (A1–C1 for English) with a free plan, plus feedback from fluent speakers in its community.
 
 ### Test Preparation Resources 📚
 #### General English Tests
