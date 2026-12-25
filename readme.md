@@ -159,6 +159,7 @@ The list includes language exchange platforms, apps for pronunciation, forums.
 - [Speechling](https://yvoronoy.github.io/awesome-english/go/speechling/) - Record sentences and get pronunciation feedback from real human coaches, free.
 - [Praktika](https://yvoronoy.github.io/awesome-english/go/praktika/) - AI tutor app for spoken conversation practice with feedback; limited free use, most features need a subscription.
 - [Cake](https://yvoronoy.github.io/awesome-english/go/cake/) - Free app with short daily clips from real videos to learn natural expressions, plus speech-recognition speaking practice.
+- [English Flow Speaking Speed Test](https://englishflowofficial.github.io/tools/speaking-speed-test-wpm.html) - Free browser test that measures speaking speed in WPM and counts filler words, no sign-up.
 
 ## Watching
 
