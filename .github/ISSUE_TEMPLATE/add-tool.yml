@@ -1,0 +1,42 @@
+name: Add your tool to Awesome English Tools
+description: Ask for a free page on the tool guide for your English learning tool.
+title: "Tool: "
+labels: ["new tool"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Web address
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What a learner can do with it
+      description: One sentence.
+    validations:
+      required: true
+  - type: input
+    id: price
+    attributes:
+      label: Price, and what is free
+    validations:
+      required: true
+  - type: dropdown
+    id: sponsored
+    attributes:
+      label: Sponsored spot
+      description: "The top of New tools for 30 days and a check within 3 working days. It never changes the result of the check. Please don't pay yet: we tell you your start date first."
+      options:
+        - No, only the free page
+        - Yes, $19 once if the tool passes
+    validations:
+      required: true
+  - type: checkboxes
+    id: maker
+    attributes:
+      label: Before you send
+      options:
+        - label: I make this tool or work for the people who do.
+          required: true

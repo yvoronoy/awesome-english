@@ -1,0 +1,22 @@
+name: Correct or remove something
+description: An old price, a wrong fact, or a page you want removed.
+title: "Fix: "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which tool or page?
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what is right?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official page that shows it
+      description: Leave this empty if there isn't one.
