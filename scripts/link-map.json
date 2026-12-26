@@ -686,9 +686,5 @@
   "https://refine.sh": {
     "slug": "refine",
     "title": "Refine"
-  },
-  "https://awesomeenglish.org/": {
-    "slug": "awesome-english-tools",
-    "title": "Awesome English Tools"
   }
 }
