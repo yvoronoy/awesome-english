@@ -29,8 +29,8 @@ body:
       label: Sponsored spot
       description: "The top of New tools for 30 days and a check within 3 working days. It never changes the result of the check. Please don't pay yet: we tell you your start date first."
       options:
-        - No, only the free page
-        - Yes, $19 once if the tool passes
+        - Free page only
+        - Sponsored spot for $19 once if the tool passes
     validations:
       required: true
   - type: checkboxes
