@@ -28,7 +28,7 @@ body:
     attributes:
       label: Sponsored spot (yes or no)
       description: "Yes means $19 once if the tool passes: the top of New tools for 30 days and a check within 3 working days. It never changes the result of the check. Please don't pay yet: we tell you your start date first."
-      placeholder: No
+      placeholder: "No"
     validations:
       required: true
   - type: checkboxes
