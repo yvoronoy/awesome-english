@@ -23,14 +23,12 @@ body:
       label: Price, and what is free
     validations:
       required: true
-  - type: dropdown
+  - type: input
     id: sponsored
     attributes:
-      label: Sponsored spot
-      description: "The top of New tools for 30 days and a check within 3 working days. It never changes the result of the check. Please don't pay yet: we tell you your start date first."
-      options:
-        - Free page only
-        - Sponsored spot for $19 once if the tool passes
+      label: Sponsored spot (yes or no)
+      description: "Yes means $19 once if the tool passes: the top of New tools for 30 days and a check within 3 working days. It never changes the result of the check. Please don't pay yet: we tell you your start date first."
+      placeholder: No
     validations:
       required: true
   - type: checkboxes
