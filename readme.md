@@ -337,6 +337,7 @@ These tools enhance your English learning experience with interactive features a
 - [YouGlish](https://yvoronoy.github.io/awesome-english/go/youglish/) - Learn word pronunciation from real-world videos.
 - [Visuwords](https://yvoronoy.github.io/awesome-english/go/visuwords/) - Visual dictionary showing word relationships and connections.
 - [LanguageTool](https://yvoronoy.github.io/awesome-english/go/languagetool/) - Open-source grammar, spelling, and style checker with browser and editor add-ons; the free tier covers basic checks.
+- [WatchPhrase](https://watchphrase.com/) - Find real movie and TV subtitle lines that contain an English phrase, with title and timecode.
 
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
