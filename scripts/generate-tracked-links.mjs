@@ -25,6 +25,10 @@ const MAP_PATH = join(ROOT, 'scripts', 'link-map.json');
 const GO_DIR = join(ROOT, 'go');
 const TRACK_BASE = 'https://yvoronoy.github.io/awesome-english/go/';
 const UMAMI_WEBSITE_ID = '650f3ef1-f91e-4185-af3e-3f74823f6b76';
+// Our own sites stay as direct links, so search engines can follow them.
+// They count their visits themselves.
+const DIRECT_PREFIXES = [TRACK_BASE, 'https://awesomeenglish.org/'];
+const isDirect = (url) => DIRECT_PREFIXES.some((prefix) => url.startsWith(prefix));
 
 const map = existsSync(MAP_PATH) ? JSON.parse(readFileSync(MAP_PATH, 'utf8')) : {};
 const usedSlugs = new Set(Object.values(map).map((e) => e.slug));
@@ -79,7 +83,7 @@ const newLines = lines.map((line) => {
   const refMatch = line.match(refDefRe);
   if (refMatch) {
     const [, prefix, label, url, suffix] = refMatch;
-    if (url.startsWith(TRACK_BASE)) return line;
+    if (isDirect(url)) return line;
     rewritten++;
     // Prefer the actual display text used as [Text][label] in the body
     // (proper casing) over deriving a title from the label itself.
@@ -89,7 +93,7 @@ const newLines = lines.map((line) => {
   }
 
   return line.replace(inlineLinkRe, (full, text, url) => {
-    if (url.startsWith(TRACK_BASE)) return full;
+    if (isDirect(url)) return full;
     rewritten++;
     return `[${text}](${TRACK_BASE}${slugFor(url, text)}/)`;
   });
