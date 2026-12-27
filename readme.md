@@ -144,6 +144,7 @@ Online radio stations provide real-time exposure to native English speakers, hel
 - [Numblr](https://yvoronoy.github.io/awesome-english/go/numblr/) - Focused listening practice for English numbers — hear dates, times, phone numbers, and money amounts in real-world contexts and type what you hear. Great for IELTS/TOEFL prep.
 - [VOA Learning English](https://yvoronoy.github.io/awesome-english/go/voa-learning-english/) - Free news stories read slowly in simple American English, with audio, video and full transcripts.
 - [ELLLO](https://yvoronoy.github.io/awesome-english/go/elllo/) - Free library of 3,000+ listening lessons for all levels, with audio or video, transcripts, vocabulary notes, and quizzes.
+- [Slow English FM](https://slowenglish.fm/) - Free 24/7 live radio in slow, easy English with world news, stories and a live transcript that highlights each word.
 
 ## Speaking
 
