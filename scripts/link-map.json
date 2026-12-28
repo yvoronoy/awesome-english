@@ -698,5 +698,9 @@
   "https://www.ldoceonline.com/": {
     "slug": "longman-dictionary-of-contemporary-english",
     "title": "Longman Dictionary of Contemporary English"
+  },
+  "https://test-english.com/": {
+    "slug": "test-english",
+    "title": "Test-English"
   }
 }
