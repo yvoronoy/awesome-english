@@ -305,7 +305,7 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [Ogden's Basic English](https://yvoronoy.github.io/awesome-english/go/ogdens-basic-english/) - List of 850 essential English words forming the foundation of the language; basis for Simple English Wikipedia.
 - [Book: Verbal Advantage by Charles Harrington Elster](https://yvoronoy.github.io/awesome-english/go/book-verbal-advantage-by-charles-harrington-elster/) - Advanced vocabulary building with detailed explanations and examples.
 - [Tatoeba](https://yvoronoy.github.io/awesome-english/go/tatoeba/) - Open database of millions of example sentences with translations and audio.
-- [New General Service List (NGSL)](https://www.newgeneralservicelist.com/) - Free, Creative Commons corpus-based list of 2,809 core English words covering about 92% of everyday English, plus academic, business, spoken, and TOEIC lists with a text profiler and flashcards.
+- [New General Service List (NGSL)](https://yvoronoy.github.io/awesome-english/go/new-general-service-list-ngsl/) - Free, Creative Commons corpus-based list of 2,809 core English words covering about 92% of everyday English, plus academic, business, spoken, and TOEIC lists with a text profiler and flashcards.
 
 ### Study Tools 🎯
 #### Flashcard Apps

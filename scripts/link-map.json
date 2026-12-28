@@ -734,5 +734,9 @@
   "https://readlang.com/": {
     "slug": "readlang",
     "title": "Readlang"
+  },
+  "https://www.newgeneralservicelist.com/": {
+    "slug": "new-general-service-list-ngsl",
+    "title": "New General Service List (NGSL)"
   }
 }
