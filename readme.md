@@ -54,6 +54,7 @@ High-leverage techniques experienced learners rely on — the "how" behind the r
 - [Sentence Mining](https://yvoronoy.github.io/awesome-english/go/sentence-mining/) - Turn sentences you meet in real content into flashcards so you learn words in context (pairs with Anki).
 - [Extensive Reading](https://yvoronoy.github.io/awesome-english/go/extensive-reading/) - Read large amounts of easy, enjoyable material for meaning to build vocabulary and fluency naturally.
 - [Refold](https://yvoronoy.github.io/awesome-english/go/refold/) - Free, step-by-step roadmap that sequences comprehensible input, immersion, and sentence mining.
+- [Paul Nation's Four Strands Guide](https://www.wgtn.ac.nz/lals/resources/paul-nations-resources/paul-nations-publications/publications/documents/foreign-language_1125.pdf) - Free 56-page guide by applied linguist Paul Nation outlining a balanced self-study framework (equal time across input, output, deliberate study, and fluency) with 20 practical activities.
 
 ## Listening
 
