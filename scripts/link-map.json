@@ -714,5 +714,17 @@
   "https://www.vocabulary.com/": {
     "slug": "vocabulary-com",
     "title": "Vocabulary.com"
+  },
+  "https://talkpal.ai/": {
+    "slug": "talkpal",
+    "title": "Talkpal"
+  },
+  "https://www.deepl.com/en/write": {
+    "slug": "deepl-write",
+    "title": "DeepL Write"
+  },
+  "https://immersivetranslate.com/": {
+    "slug": "immersive-translate",
+    "title": "Immersive Translate"
   }
 }

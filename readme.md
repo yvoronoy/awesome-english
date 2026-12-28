@@ -163,7 +163,7 @@ The list includes language exchange platforms, apps for pronunciation, forums.
 - [Praktika](https://yvoronoy.github.io/awesome-english/go/praktika/) - AI tutor app for spoken conversation practice with feedback; limited free use, most features need a subscription.
 - [Cake](https://yvoronoy.github.io/awesome-english/go/cake/) - Free app with short daily clips from real videos to learn natural expressions, plus speech-recognition speaking practice.
 - [Free4Talk](https://yvoronoy.github.io/awesome-english/go/free4talk/) - Free voice-chat rooms where learners join live conversations with people from around the world to practice speaking.
-- [Talkpal](https://talkpal.ai/) - AI tutor for spoken and written conversation practice with feedback, in English and other languages; the free Basic plan allows 10 minutes of chat a day.
+- [Talkpal](https://yvoronoy.github.io/awesome-english/go/talkpal/) - AI tutor for spoken and written conversation practice with feedback, in English and other languages; the free Basic plan allows 10 minutes of chat a day.
 
 ## Watching
 
@@ -259,7 +259,7 @@ Writing is a fundamental skill in English learning that helps reinforce vocabula
 #### AI Writing Assistants 🤖
 - [Hemingway Editor](https://yvoronoy.github.io/awesome-english/go/hemingway-editor/) - Helps simplify and clarify your writing by identifying complex sentences and common errors.
 - [Refine](https://yvoronoy.github.io/awesome-english/go/refine/) - Mac writing assistant with grammar checks, autocomplete, and word suggestions from your native language.
-- [DeepL Write](https://www.deepl.com/en/write) - AI writing assistant from DeepL that fixes grammar, spelling, and punctuation and suggests more natural wording; free for texts up to 1,500 characters.
+- [DeepL Write](https://yvoronoy.github.io/awesome-english/go/deepl-write/) - AI writing assistant from DeepL that fixes grammar, spelling, and punctuation and suggests more natural wording; free for texts up to 1,500 characters.
 
 ### Writing Tips 💡
 - Practice writing for at least 15 minutes every day
@@ -344,7 +344,7 @@ These tools enhance your English learning experience with interactive features a
 - [YouGlish](https://yvoronoy.github.io/awesome-english/go/youglish/) - Learn word pronunciation from real-world videos.
 - [Visuwords](https://yvoronoy.github.io/awesome-english/go/visuwords/) - Visual dictionary showing word relationships and connections.
 - [LanguageTool](https://yvoronoy.github.io/awesome-english/go/languagetool/) - Open-source grammar, spelling, and style checker with browser and editor add-ons; the free tier covers basic checks.
-- [Immersive Translate](https://immersivetranslate.com/) - Browser extension that shows web pages, PDFs, e-books, and YouTube subtitles in two languages side by side; the free plan covers everyday bilingual reading.
+- [Immersive Translate](https://yvoronoy.github.io/awesome-english/go/immersive-translate/) - Browser extension that shows web pages, PDFs, e-books, and YouTube subtitles in two languages side by side; the free plan covers everyday bilingual reading.
 
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
