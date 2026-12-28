@@ -187,6 +187,7 @@ Watching YouTube helps learn English by providing exposure to authentic language
 - [JForrest English](https://yvoronoy.github.io/awesome-english/go/jforrest-english/) - Free daily lessons on vocabulary, phrasal verbs, and fluency, often built around news stories and shadowing practice.
 - [English Addict with Mr Duncan](https://yvoronoy.github.io/awesome-english/go/english-addict-with-mr-duncan/) - Free lessons and long live streams on everyday British English, from one of YouTube's longest-running English teachers.
 - [Arnel's Everyday English](https://yvoronoy.github.io/awesome-english/go/arnels-everyday-english/) - Free short lessons on natural American English expressions, phrasal verbs, and everyday conversation.
+- [Cloud English](https://www.youtube.com/@CloudEnglish) - American English lessons and a large series on using ChatGPT, Gemini, and other AI tools to practice speaking and vocabulary.
 
 ### Live TV Channels
 
