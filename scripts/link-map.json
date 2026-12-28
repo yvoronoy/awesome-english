@@ -706,5 +706,9 @@
   "https://ieltsliz.com/": {
     "slug": "ielts-liz",
     "title": "IELTS Liz"
+  },
+  "https://www.free4talk.com/": {
+    "slug": "free4talk",
+    "title": "Free4Talk"
   }
 }
