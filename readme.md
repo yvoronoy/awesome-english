@@ -296,6 +296,7 @@ Understanding grammar is essential for mastering English. These resources provid
 - [Ego4u](https://yvoronoy.github.io/awesome-english/go/ego4u/) - Comprehensive grammar lessons and interactive tests.
 - [My English Pages](https://yvoronoy.github.io/awesome-english/go/my-english-pages/) - Detailed grammar reference guide with examples and exercises.
 - [English Club](https://yvoronoy.github.io/awesome-english/go/english-club/) - Clear explanations of English grammar rules with practice activities.
+- [Perfect English Grammar](https://www.perfect-english-grammar.com/) - Clear grammar explanations with more than 400 free exercises and downloadable PDFs.
 
 ## Vocabulary
 
