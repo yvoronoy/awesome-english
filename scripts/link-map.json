@@ -730,5 +730,9 @@
   "https://www.wordhippo.com/": {
     "slug": "wordhippo",
     "title": "WordHippo"
+  },
+  "https://readlang.com/": {
+    "slug": "readlang",
+    "title": "Readlang"
   }
 }

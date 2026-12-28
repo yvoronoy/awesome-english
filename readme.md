@@ -346,7 +346,7 @@ These tools enhance your English learning experience with interactive features a
 - [Visuwords](https://yvoronoy.github.io/awesome-english/go/visuwords/) - Visual dictionary showing word relationships and connections.
 - [LanguageTool](https://yvoronoy.github.io/awesome-english/go/languagetool/) - Open-source grammar, spelling, and style checker with browser and editor add-ons; the free tier covers basic checks.
 - [Immersive Translate](https://yvoronoy.github.io/awesome-english/go/immersive-translate/) - Browser extension that shows web pages, PDFs, e-books, and YouTube subtitles in two languages side by side; the free plan covers everyday bilingual reading.
-- [Readlang](https://readlang.com/) - Web reader and browser extension that translates words you click on any page or uploaded text and turns them into flashcards; free accounts get unlimited single-word translations and 10 phrase translations a day.
+- [Readlang](https://yvoronoy.github.io/awesome-english/go/readlang/) - Web reader and browser extension that translates words you click on any page or uploaded text and turns them into flashcards; free accounts get unlimited single-word translations and 10 phrase translations a day.
 
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
