@@ -710,5 +710,9 @@
   "https://www.free4talk.com/": {
     "slug": "free4talk",
     "title": "Free4Talk"
+  },
+  "https://www.vocabulary.com/": {
+    "slug": "vocabulary-com",
+    "title": "Vocabulary.com"
   }
 }
