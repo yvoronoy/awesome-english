@@ -694,5 +694,9 @@
   "https://www.youtube.com/@CloudEnglish": {
     "slug": "cloud-english",
     "title": "Cloud English"
+  },
+  "https://www.ldoceonline.com/": {
+    "slug": "longman-dictionary-of-contemporary-english",
+    "title": "Longman Dictionary of Contemporary English"
   }
 }
