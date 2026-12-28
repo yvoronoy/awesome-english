@@ -702,5 +702,9 @@
   "https://test-english.com/": {
     "slug": "test-english",
     "title": "Test-English"
+  },
+  "https://ieltsliz.com/": {
+    "slug": "ielts-liz",
+    "title": "IELTS Liz"
   }
 }
