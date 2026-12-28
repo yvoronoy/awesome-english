@@ -726,5 +726,9 @@
   "https://immersivetranslate.com/": {
     "slug": "immersive-translate",
     "title": "Immersive Translate"
+  },
+  "https://www.wordhippo.com/": {
+    "slug": "wordhippo",
+    "title": "WordHippo"
   }
 }

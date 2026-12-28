@@ -329,7 +329,7 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [WordReference](https://yvoronoy.github.io/awesome-english/go/wordreference/) - Free bilingual dictionaries, English definitions, collocations, and active language forums for nuanced usage questions.
 - [Longman Dictionary of Contemporary English](https://yvoronoy.github.io/awesome-english/go/longman-dictionary-of-contemporary-english/) - Free learner's dictionary from Longman, with plain-English definitions written using only the 2,000 most common words, frequency markers, and example sentences with British and American audio.
 - [Vocabulary.com](https://yvoronoy.github.io/awesome-english/go/vocabulary-com/) - Dictionary with plain-language explanations, plus an adaptive vocabulary trainer; free accounts get 10 trainer questions a day.
-- [WordHippo](https://www.wordhippo.com/) - Free word tools with synonyms, antonyms, word forms, example sentences, and rhymes for a given word.
+- [WordHippo](https://yvoronoy.github.io/awesome-english/go/wordhippo/) - Free word tools with synonyms, antonyms, word forms, example sentences, and rhymes for a given word.
 
 ## Tools
 
