@@ -349,6 +349,7 @@ These tools enhance your English learning experience with interactive features a
 - [LanguageTool](https://yvoronoy.github.io/awesome-english/go/languagetool/) - Open-source grammar, spelling, and style checker with browser and editor add-ons; the free tier covers basic checks.
 - [Immersive Translate](https://yvoronoy.github.io/awesome-english/go/immersive-translate/) - Browser extension that shows web pages, PDFs, e-books, and YouTube subtitles in two languages side by side; the free plan covers everyday bilingual reading.
 - [Readlang](https://yvoronoy.github.io/awesome-english/go/readlang/) - Web reader and browser extension that translates words you click on any page or uploaded text and turns them into flashcards; free accounts get unlimited single-word translations and 10 phrase translations a day.
+- [Mimi](https://github.com/yuxino/Mimi) - Compare live English captions with a translation on videos without subtitles. The app is free. Cloud services require your own credentials and may charge for use.
 
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
