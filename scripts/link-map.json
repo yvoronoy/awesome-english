@@ -738,5 +738,9 @@
   "https://www.newgeneralservicelist.com/": {
     "slug": "new-general-service-list-ngsl",
     "title": "New General Service List (NGSL)"
+  },
+  "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000": {
+    "slug": "oxford-3000-and-5000",
+    "title": "Oxford 3000 and 5000"
   }
 }
