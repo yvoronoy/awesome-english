@@ -690,5 +690,9 @@
   "https://slowenglish.fm/": {
     "slug": "slow-english-fm",
     "title": "Slow English FM"
+  },
+  "https://www.youtube.com/@CloudEnglish": {
+    "slug": "cloud-english",
+    "title": "Cloud English"
   }
 }
