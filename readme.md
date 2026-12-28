@@ -163,6 +163,7 @@ The list includes language exchange platforms, apps for pronunciation, forums.
 - [Praktika](https://yvoronoy.github.io/awesome-english/go/praktika/) - AI tutor app for spoken conversation practice with feedback; limited free use, most features need a subscription.
 - [Cake](https://yvoronoy.github.io/awesome-english/go/cake/) - Free app with short daily clips from real videos to learn natural expressions, plus speech-recognition speaking practice.
 - [Free4Talk](https://yvoronoy.github.io/awesome-english/go/free4talk/) - Free voice-chat rooms where learners join live conversations with people from around the world to practice speaking.
+- [Talkpal](https://talkpal.ai/) - AI tutor for spoken and written conversation practice with feedback, in English and other languages; the free Basic plan allows 10 minutes of chat a day.
 
 ## Watching
 
