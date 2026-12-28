@@ -296,6 +296,7 @@ Understanding grammar is essential for mastering English. These resources provid
 - [Ego4u](https://yvoronoy.github.io/awesome-english/go/ego4u/) - Comprehensive grammar lessons and interactive tests.
 - [My English Pages](https://yvoronoy.github.io/awesome-english/go/my-english-pages/) - Detailed grammar reference guide with examples and exercises.
 - [English Club](https://yvoronoy.github.io/awesome-english/go/english-club/) - Clear explanations of English grammar rules with practice activities.
+- [English Grammar Today (Cambridge Dictionary)](https://dictionary.cambridge.org/grammar/british-grammar/) - Free grammar reference from Cambridge with clear explanations and hundreds of examples from natural written and spoken English.
 
 ## Vocabulary
 
