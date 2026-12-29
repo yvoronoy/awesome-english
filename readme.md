@@ -54,6 +54,8 @@ High-leverage techniques experienced learners rely on — the "how" behind the r
 - [Sentence Mining](https://yvoronoy.github.io/awesome-english/go/sentence-mining/) - Turn sentences you meet in real content into flashcards so you learn words in context (pairs with Anki).
 - [Extensive Reading](https://yvoronoy.github.io/awesome-english/go/extensive-reading/) - Read large amounts of easy, enjoyable material for meaning to build vocabulary and fluency naturally.
 - [Refold](https://yvoronoy.github.io/awesome-english/go/refold/) - Free, step-by-step roadmap that sequences comprehensible input, immersion, and sentence mining.
+- [Paul Nation's Four Strands Guide](https://yvoronoy.github.io/awesome-english/go/paul-nations-four-strands-guide/) - Free 56-page guide by applied linguist Paul Nation outlining a balanced self-study framework (equal time across input, output, deliberate study, and fluency) with 20 practical activities.
+- [Antimoon](https://yvoronoy.github.io/awesome-english/go/antimoon/) - Classic six-step self-study guide for learning English through massive comprehensible input, monolingual dictionaries, pronunciation attention, and spaced repetition.
 
 ## Listening
 
@@ -141,6 +143,7 @@ Online radio stations provide real-time exposure to native English speakers, hel
 - [ESL Lab](https://yvoronoy.github.io/awesome-english/go/esl-lab/) - Offers English listening comprehension exercises with conversations at various levels.
 - [EngVid](https://yvoronoy.github.io/awesome-english/go/engvid/) - Provides free English video lessons on grammar, vocabulary, pronunciation, and more.
 - [Pimsleur](https://yvoronoy.github.io/awesome-english/go/pimsleur/) - Audio-first courses that build speaking and listening through spaced, spoken-response drills.
+- [USA Learns](https://yvoronoy.github.io/awesome-english/go/usa-learns/) - Free, structured English courses from beginner to intermediate covering listening, speaking, reading, writing, vocabulary, and grammar, run by the Sacramento County Office of Education.
 - [Numblr](https://yvoronoy.github.io/awesome-english/go/numblr/) - Focused listening practice for English numbers — hear dates, times, phone numbers, and money amounts in real-world contexts and type what you hear. Great for IELTS/TOEFL prep.
 - [VOA Learning English](https://yvoronoy.github.io/awesome-english/go/voa-learning-english/) - Free news stories read slowly in simple American English, with audio, video and full transcripts.
 - [ELLLO](https://yvoronoy.github.io/awesome-english/go/elllo/) - Free library of 3,000+ listening lessons for all levels, with audio or video, transcripts, vocabulary notes, and quizzes.
@@ -244,6 +247,7 @@ These books vary in complexity and genre, allowing learners to choose according 
 - [Harry Potter Series](https://yvoronoy.github.io/awesome-english/go/harry-potter-series/) - Popular book series with gradually increasing language complexity, suitable for learners.
 - [Pride and Prejudice](https://yvoronoy.github.io/awesome-english/go/pride-and-prejudice/) - Classic novel offering rich insights into English literature and culture; challenging vocabulary makes it suitable for advanced learners.
 - [Animal Farm](https://yvoronoy.github.io/awesome-english/go/animal-farm/) - Short allegorical novella using simple language to convey complex themes about power and society.
+- [Project Gutenberg](https://yvoronoy.github.io/awesome-english/go/project-gutenberg/) - Free library of more than 75,000 public-domain ebooks, including many English classics.
 - [LibriVox](https://librivox.org/) - Free public-domain audiobooks read by volunteers, useful for listening along while reading.
 
 ## Writing
@@ -256,6 +260,7 @@ Writing is a fundamental skill in English learning that helps reinforce vocabula
 - [750 Words](https://yvoronoy.github.io/awesome-english/go/750-words/) - Encourages daily private writing through gamification and statistics tracking.
 - [Write & Improve by Cambridge](https://yvoronoy.github.io/awesome-english/go/write-and-improve-by-cambridge/) - Offers daily writing tasks with automated feedback at various proficiency levels.
 - [ThoughtCo's ESL Writing Exercises](https://yvoronoy.github.io/awesome-english/go/thoughtcos-esl-writing-exercises/) - Provides various writing prompts and structured exercises.
+- [Purdue OWL](https://yvoronoy.github.io/awesome-english/go/purdue-owl/) - Free writing guide from Purdue University covering grammar, academic and professional writing, citations, and ESL writing.
 
 #### AI Writing Assistants 🤖
 - [Hemingway Editor](https://yvoronoy.github.io/awesome-english/go/hemingway-editor/) - Helps simplify and clarify your writing by identifying complex sentences and common errors.
@@ -297,6 +302,7 @@ Understanding grammar is essential for mastering English. These resources provid
 - [Ego4u](https://yvoronoy.github.io/awesome-english/go/ego4u/) - Comprehensive grammar lessons and interactive tests.
 - [My English Pages](https://yvoronoy.github.io/awesome-english/go/my-english-pages/) - Detailed grammar reference guide with examples and exercises.
 - [English Club](https://yvoronoy.github.io/awesome-english/go/english-club/) - Clear explanations of English grammar rules with practice activities.
+- [Perfect English Grammar](https://yvoronoy.github.io/awesome-english/go/perfect-english-grammar/) - Clear grammar explanations with more than 400 free exercises and downloadable PDFs.
 
 ## Vocabulary
 
@@ -333,6 +339,7 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [Longman Dictionary of Contemporary English](https://yvoronoy.github.io/awesome-english/go/longman-dictionary-of-contemporary-english/) - Free learner's dictionary from Longman, with plain-English definitions written using only the 2,000 most common words, frequency markers, and example sentences with British and American audio.
 - [Vocabulary.com](https://yvoronoy.github.io/awesome-english/go/vocabulary-com/) - Dictionary with plain-language explanations, plus an adaptive vocabulary trainer; free accounts get 10 trainer questions a day.
 - [WordHippo](https://yvoronoy.github.io/awesome-english/go/wordhippo/) - Free word tools with synonyms, antonyms, word forms, example sentences, and rhymes for a given word.
+- [Ozdic](https://yvoronoy.github.io/awesome-english/go/ozdic/) - Collocation dictionary for learners showing which words commonly go together, with definitions, idioms, and example sentences.
 
 ## Tools
 
