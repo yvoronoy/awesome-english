@@ -742,5 +742,17 @@
   "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000": {
     "slug": "oxford-3000-and-5000",
     "title": "Oxford 3000 and 5000"
+  },
+  "https://www.wgtn.ac.nz/lals/resources/paul-nations-resources/paul-nations-publications/publications/documents/foreign-language_1125.pdf": {
+    "slug": "paul-nations-four-strands-guide",
+    "title": "Paul Nation's Four Strands Guide"
+  },
+  "https://www.usalearns.org/": {
+    "slug": "usa-learns",
+    "title": "USA Learns"
+  },
+  "https://www.gutenberg.org/": {
+    "slug": "project-gutenberg",
+    "title": "Project Gutenberg"
   }
 }
