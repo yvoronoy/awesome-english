@@ -350,6 +350,8 @@ These tools enhance your English learning experience with interactive features a
 - [Immersive Translate](https://yvoronoy.github.io/awesome-english/go/immersive-translate/) - Browser extension that shows web pages, PDFs, e-books, and YouTube subtitles in two languages side by side; the free plan covers everyday bilingual reading.
 - [Readlang](https://yvoronoy.github.io/awesome-english/go/readlang/) - Web reader and browser extension that translates words you click on any page or uploaded text and turns them into flashcards; free accounts get unlimited single-word translations and 10 phrase translations a day.
 
+- [Phonoko](https://phonoko.com) - Free browser playground for English listening dictation, 8-color phonics, a 48-phoneme interactive IPA mouth-shape board, and free CEFR/IELTS/Text-to-IPA tools; no signup required to start.
+
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
 - [EF SET](https://yvoronoy.github.io/awesome-english/go/ef-set/) - Free CEFR-aligned (A1–C2) standardized English tests (15, 50, or 90 minutes) with a shareable certificate.
