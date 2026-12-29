@@ -249,6 +249,7 @@ These books vary in complexity and genre, allowing learners to choose according 
 - [Animal Farm](https://yvoronoy.github.io/awesome-english/go/animal-farm/) - Short allegorical novella using simple language to convey complex themes about power and society.
 - [Project Gutenberg](https://yvoronoy.github.io/awesome-english/go/project-gutenberg/) - Free library of more than 75,000 public-domain ebooks, including many English classics.
 - [LibriVox](https://yvoronoy.github.io/awesome-english/go/librivox/) - Free public-domain audiobooks read by volunteers, useful for listening along while reading.
+- [Standard Ebooks](https://standardebooks.org/) - Volunteer-produced, carefully formatted public-domain ebooks, free and easy to read on e-readers and phones.
 
 ## Writing
 
