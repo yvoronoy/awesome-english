@@ -762,5 +762,9 @@
   "https://www.perfect-english-grammar.com/": {
     "slug": "perfect-english-grammar",
     "title": "Perfect English Grammar"
+  },
+  "https://ozdic.com/": {
+    "slug": "ozdic",
+    "title": "Ozdic"
   }
 }
