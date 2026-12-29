@@ -766,5 +766,9 @@
   "https://ozdic.com/": {
     "slug": "ozdic",
     "title": "Ozdic"
+  },
+  "https://www.antimoon.com/how/howtolearn.htm": {
+    "slug": "antimoon",
+    "title": "Antimoon"
   }
 }

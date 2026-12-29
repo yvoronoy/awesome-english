@@ -55,7 +55,7 @@ High-leverage techniques experienced learners rely on — the "how" behind the r
 - [Extensive Reading](https://yvoronoy.github.io/awesome-english/go/extensive-reading/) - Read large amounts of easy, enjoyable material for meaning to build vocabulary and fluency naturally.
 - [Refold](https://yvoronoy.github.io/awesome-english/go/refold/) - Free, step-by-step roadmap that sequences comprehensible input, immersion, and sentence mining.
 - [Paul Nation's Four Strands Guide](https://yvoronoy.github.io/awesome-english/go/paul-nations-four-strands-guide/) - Free 56-page guide by applied linguist Paul Nation outlining a balanced self-study framework (equal time across input, output, deliberate study, and fluency) with 20 practical activities.
-- [Antimoon](https://www.antimoon.com/how/howtolearn.htm) - Classic six-step self-study guide for learning English through massive comprehensible input, monolingual dictionaries, pronunciation attention, and spaced repetition.
+- [Antimoon](https://yvoronoy.github.io/awesome-english/go/antimoon/) - Classic six-step self-study guide for learning English through massive comprehensible input, monolingual dictionaries, pronunciation attention, and spaced repetition.
 
 ## Listening
 
