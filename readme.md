@@ -303,7 +303,7 @@ Understanding grammar is essential for mastering English. These resources provid
 - [My English Pages](https://yvoronoy.github.io/awesome-english/go/my-english-pages/) - Detailed grammar reference guide with examples and exercises.
 - [English Club](https://yvoronoy.github.io/awesome-english/go/english-club/) - Clear explanations of English grammar rules with practice activities.
 - [Perfect English Grammar](https://yvoronoy.github.io/awesome-english/go/perfect-english-grammar/) - Clear grammar explanations with more than 400 free exercises and downloadable PDFs.
-- [English Grammar Today (Cambridge Dictionary)](https://dictionary.cambridge.org/grammar/british-grammar/) - Free grammar reference from Cambridge with clear explanations and hundreds of examples from natural written and spoken English.
+- [English Grammar Today (Cambridge Dictionary)](https://yvoronoy.github.io/awesome-english/go/english-grammar-today-cambridge-dictionary/) - Free grammar reference from Cambridge with clear explanations and hundreds of examples from natural written and spoken English.
 
 ## Vocabulary
 
