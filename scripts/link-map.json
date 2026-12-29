@@ -770,5 +770,9 @@
   "https://www.antimoon.com/how/howtolearn.htm": {
     "slug": "antimoon",
     "title": "Antimoon"
+  },
+  "https://librivox.org/": {
+    "slug": "librivox",
+    "title": "LibriVox"
   }
 }
