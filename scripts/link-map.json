@@ -770,5 +770,13 @@
   "https://www.antimoon.com/how/howtolearn.htm": {
     "slug": "antimoon",
     "title": "Antimoon"
+  },
+  "https://librivox.org/": {
+    "slug": "librivox",
+    "title": "LibriVox"
+  },
+  "https://dictionary.cambridge.org/grammar/british-grammar/": {
+    "slug": "english-grammar-today-cambridge-dictionary",
+    "title": "English Grammar Today (Cambridge Dictionary)"
   }
 }
