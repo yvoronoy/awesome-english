@@ -754,5 +754,13 @@
   "https://www.gutenberg.org/": {
     "slug": "project-gutenberg",
     "title": "Project Gutenberg"
+  },
+  "https://owl.purdue.edu/owl/": {
+    "slug": "purdue-owl",
+    "title": "Purdue OWL"
+  },
+  "https://www.perfect-english-grammar.com/": {
+    "slug": "perfect-english-grammar",
+    "title": "Perfect English Grammar"
   }
 }

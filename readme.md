@@ -258,7 +258,7 @@ Writing is a fundamental skill in English learning that helps reinforce vocabula
 - [750 Words](https://yvoronoy.github.io/awesome-english/go/750-words/) - Encourages daily private writing through gamification and statistics tracking.
 - [Write & Improve by Cambridge](https://yvoronoy.github.io/awesome-english/go/write-and-improve-by-cambridge/) - Offers daily writing tasks with automated feedback at various proficiency levels.
 - [ThoughtCo's ESL Writing Exercises](https://yvoronoy.github.io/awesome-english/go/thoughtcos-esl-writing-exercises/) - Provides various writing prompts and structured exercises.
-- [Purdue OWL](https://owl.purdue.edu/owl/) - Free writing guide from Purdue University covering grammar, academic and professional writing, citations, and ESL writing.
+- [Purdue OWL](https://yvoronoy.github.io/awesome-english/go/purdue-owl/) - Free writing guide from Purdue University covering grammar, academic and professional writing, citations, and ESL writing.
 
 #### AI Writing Assistants 🤖
 - [Hemingway Editor](https://yvoronoy.github.io/awesome-english/go/hemingway-editor/) - Helps simplify and clarify your writing by identifying complex sentences and common errors.
@@ -300,7 +300,7 @@ Understanding grammar is essential for mastering English. These resources provid
 - [Ego4u](https://yvoronoy.github.io/awesome-english/go/ego4u/) - Comprehensive grammar lessons and interactive tests.
 - [My English Pages](https://yvoronoy.github.io/awesome-english/go/my-english-pages/) - Detailed grammar reference guide with examples and exercises.
 - [English Club](https://yvoronoy.github.io/awesome-english/go/english-club/) - Clear explanations of English grammar rules with practice activities.
-- [Perfect English Grammar](https://www.perfect-english-grammar.com/) - Clear grammar explanations with more than 400 free exercises and downloadable PDFs.
+- [Perfect English Grammar](https://yvoronoy.github.io/awesome-english/go/perfect-english-grammar/) - Clear grammar explanations with more than 400 free exercises and downloadable PDFs.
 
 ## Vocabulary
 
