@@ -778,5 +778,9 @@
   "https://dictionary.cambridge.org/grammar/british-grammar/": {
     "slug": "english-grammar-today-cambridge-dictionary",
     "title": "English Grammar Today (Cambridge Dictionary)"
+  },
+  "https://standardebooks.org/": {
+    "slug": "standard-ebooks",
+    "title": "Standard Ebooks"
   }
 }
