@@ -258,6 +258,7 @@ Writing is a fundamental skill in English learning that helps reinforce vocabula
 - [750 Words](https://yvoronoy.github.io/awesome-english/go/750-words/) - Encourages daily private writing through gamification and statistics tracking.
 - [Write & Improve by Cambridge](https://yvoronoy.github.io/awesome-english/go/write-and-improve-by-cambridge/) - Offers daily writing tasks with automated feedback at various proficiency levels.
 - [ThoughtCo's ESL Writing Exercises](https://yvoronoy.github.io/awesome-english/go/thoughtcos-esl-writing-exercises/) - Provides various writing prompts and structured exercises.
+- [Purdue OWL](https://owl.purdue.edu/owl/) - Free writing guide from Purdue University covering grammar, academic and professional writing, citations, and ESL writing.
 
 #### AI Writing Assistants 🤖
 - [Hemingway Editor](https://yvoronoy.github.io/awesome-english/go/hemingway-editor/) - Helps simplify and clarify your writing by identifying complex sentences and common errors.
