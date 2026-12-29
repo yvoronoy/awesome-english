@@ -782,5 +782,9 @@
   "https://standardebooks.org/": {
     "slug": "standard-ebooks",
     "title": "Standard Ebooks"
+  },
+  "https://langcorrect.com/": {
+    "slug": "langcorrect",
+    "title": "LangCorrect"
   }
 }
