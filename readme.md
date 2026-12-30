@@ -360,6 +360,7 @@ These tools enhance your English learning experience with interactive features a
 - [LanguageTool](https://yvoronoy.github.io/awesome-english/go/languagetool/) - Open-source grammar, spelling, and style checker with browser and editor add-ons; the free tier covers basic checks.
 - [Immersive Translate](https://yvoronoy.github.io/awesome-english/go/immersive-translate/) - Browser extension that shows web pages, PDFs, e-books, and YouTube subtitles in two languages side by side; the free plan covers everyday bilingual reading.
 - [Readlang](https://yvoronoy.github.io/awesome-english/go/readlang/) - Web reader and browser extension that translates words you click on any page or uploaded text and turns them into flashcards; free accounts get unlimited single-word translations and 10 phrase translations a day.
+- [XO English](https://www.xoenglish.com/tools/movie-quote-finder/) - Free multi-register English corpus and movie/TV clip finder indexing 4.94M timestamped lines across 29 TV series, 518 films, 6,523 TED talks, and 1,197 books with 11-language context notes and no sign-up required.
 
 ### Assessment Tools 📊
 - [Test Your Vocab](https://yvoronoy.github.io/awesome-english/go/test-your-vocab/) - Estimate your English vocabulary size.
