@@ -239,6 +239,7 @@ Reading is a core skill for learning English, as it builds vocabulary, enhances 
 - [Today I Found Out](https://yvoronoy.github.io/awesome-english/go/today-i-found-out/) - Daily interesting fact articles from various authors.
 - [Scripps News](https://yvoronoy.github.io/awesome-english/go/scripps-news/) - Short news with transcriptions (formerly Newsy).
 - [Engoo](https://yvoronoy.github.io/awesome-english/go/engoo/) - Daily news for English learners.
+- [Beeblio](https://beebl.io/) - Reader that generates stories, dialogues and articles built from words you already know, with a few new ones each time; tap a word for its meaning and audio; saved words go into spaced repetition.
 
 ### Books
 
