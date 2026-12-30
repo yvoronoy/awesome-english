@@ -327,6 +327,7 @@ Building a strong vocabulary is crucial for effective communication. These resou
 - [Sink In](https://yvoronoy.github.io/awesome-english/go/sink-in/) - Phrasal verbs as a system. The app has animated illustrations and flashcards
 - [Word Atlas / Ciguang](https://yvoronoy.github.io/awesome-english/go/word-atlas-ciguang/) - 7,298 illustrated IELTS vocabulary words with UK/US audio, interactive word-family map, and FSRS-6 spaced repetition (free open-source web app + native iOS app).
 - [Clozemaster](https://yvoronoy.github.io/awesome-english/go/clozemaster/) - Fill-in-the-blank sentence drills for building vocabulary in context; free tier covers 30 sentences per day.
+- [Flashcard Maker](https://flashcardmaker.me/) - Free AI tool that turns notes and PDFs into study flashcards in seconds, with Anki (`.apkg`) and printable PDF export; first PDF is free with no sign-up.
 
 #### Dictionary Resources 📚
 - [Forvo](https://yvoronoy.github.io/awesome-english/go/forvo/) - Native speaker pronunciations of words from different English-speaking regions.
