@@ -376,6 +376,7 @@ Regular practice and assessment help track your progress and identify areas for 
 - [The Daily Lesson](https://yvoronoy.github.io/awesome-english/go/the-daily-lesson/) - 365 daily 5-minute English lessons across 4 tracks (learn / grow / teach / trivia) with an AI teacher (Kelly). Runs a live vocabulary-retention pilot with Cohen's d measurement at [/pilot](https://yvoronoy.github.io/awesome-english/go/pilot/). Free 7-day trial.
 - [Busuu](https://yvoronoy.github.io/awesome-english/go/busuu/) - Structured CEFR-aligned courses (A1–C1 for English) with a free plan, plus feedback from fluent speakers in its community.
 - [Test-English](https://yvoronoy.github.io/awesome-english/go/test-english/) - Free grammar, vocabulary, listening, reading, and writing lessons and tests sorted by level from A0 to C1, plus exam practice for Cambridge, IELTS, and TOEFL.
+- [Wherele](https://wherele.com/?utm_source=awesome_english) - Free zero-login 5-stop World Tour audio guessing game across 100+ world languages and regional accents (including global English dialects), with 18 UI languages.
 
 ### Test Preparation Resources 📚
 #### General English Tests
